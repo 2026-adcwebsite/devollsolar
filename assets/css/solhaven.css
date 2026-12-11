@@ -12,11 +12,11 @@
 }
 :root {
   --sky: #e7f4ff;
-  --blue: #144fe3;
-  --ink: #132d54;
+  --Turquioise: #00acc4;
+  --ink: #007F9E;
   --white: #fff;
-  --slate: #53657b;
-  --sun: #ffda64;
+  --slate: #04c8dd;
+  --sun: #FFC107;
   --line: #cbd9e7;
   --header: 88px;
   --ui: cubic-bezier(0.22, 0.61, 0.36, 1);
@@ -588,14 +588,14 @@ fieldset legend {
   min-height: 130px;
   max-height: 320px;
   scrollbar-width: thin;
-  scrollbar-color: #7388a3 transparent;
+  scrollbar-color: #57dbe9 transparent;
 }
 .field input:hover,
 .field textarea:hover {
   border-color: var(--blue);
 }
 ::placeholder {
-  color: #697d91;
+  color: #57dbe9;
   opacity: 1;
 }
 .field small {
@@ -797,7 +797,7 @@ details[open]:not([data-expanded="false"]) .chevron {
 }
 .footer-bottom a {
   text-decoration: underline;
-  text-decoration-color: #7ba0f8;
+  text-decoration-color: #04c8dd;
   text-underline-offset: 4px;
   transition: text-decoration-color 0.2s;
 }
