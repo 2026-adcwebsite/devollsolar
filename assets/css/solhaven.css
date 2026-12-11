@@ -1198,7 +1198,7 @@ details[open]:not([data-expanded="false"]) .chevron {
     gap: 8px;
   }
   .brand img {
-    width: 55px;
+    width: 255px;
     height: auto;
   }
   .hero-intro {
