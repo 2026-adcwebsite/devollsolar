@@ -1198,8 +1198,8 @@ details[open]:not([data-expanded="false"]) .chevron {
     gap: 8px;
   }
   .brand img {
-    width: 30px;
-    height: 30px;
+    width: 55px;
+    height: auto;
   }
   .hero-intro {
     padding: 35px 20px 34px;
